@@ -25,3 +25,7 @@ Profissional em transição para Qualidade de Software (QA), com foco em testes 
 - [Relatório de Bugs](./documentos/relatorio-de-bugs.md)
 - [Automação](./automacao/README.md)
 - [Evidências](./evidencias/)
+
+##  CI/CD
+Os testes de automação (Cypress e Playwright) rodam automaticamente a cada push via GitHub Actions:
+ [Ver pipelines](https://github.com/araujoapg/meu-portfolio-qa/actions)
