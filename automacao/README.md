@@ -24,20 +24,23 @@ npx cypress run    # modo headless + relatório
 
 Além do Cypress, o projeto conta com uma suíte de testes E2E em **Playwright** (JavaScript), espelhando os fluxos críticos do SauceDemo e validando a experiência do usuário em diferentes navegadores.
 
-### ✅ Fluxos automatizados
+### Fluxos automatizados
 - Login com sucesso e com credenciais inválidas
 - Adicionar e remover produto do carrinho
 - Finalizar compra com sucesso
 
-### 🌐 Navegadores validados
+### Navegadores validados
 - Chromium (Chrome/Edge)
 - Firefox
 - WebKit (Safari)
 
-### ▶️ Como rodar
+###  Como rodar
 ```bash
 cd playwright
 npm install
 npx playwright test
 npx playwright show-report
 ```
+
+###  CI/CD
+Os testes do Playwright rodam automaticamente a cada push via GitHub Actions.
