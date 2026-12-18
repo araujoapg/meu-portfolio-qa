@@ -1,0 +1,27 @@
+name: Playwright Tests
+
+on: [push, pull_request]
+
+jobs:
+  playwright-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        working-directory: ./automacao/playwright
+        run: npm install
+
+      - name: Install Playwright browsers
+        working-directory: ./automacao/playwright
+        run: npx playwright install --with-deps
+
+      - name: Run Playwright tests
+        working-directory: ./automacao/playwright
+        run: npx playwright test
